@@ -1,10 +1,10 @@
-# _Biblica Open Nepali Contemporary Version_ Aquifer Resource
+# _Biblica® Open Nepali Contemporary Version_ Aquifer Resource
 
 This repository (`BiblicaOpenNepaliContemporaryVersion`) contains an Aquifer Bible resource with resource-level metadata and content files in USFM and USX formats.
 
 ## License
 
-_Biblica® Open Nepali Contemporary Version_ © 2024 [Biblica](https://www.biblica.com/)
+_Biblica® Open Nepali Contemporary Version_ © 1998, 2006, 2021, 2024 [Biblica, Inc.](https://www.biblica.com/)
 
 This resource is licensed under the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
 
