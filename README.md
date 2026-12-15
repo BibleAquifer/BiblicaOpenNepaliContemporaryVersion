@@ -8,6 +8,10 @@ _Biblica® Open Nepali Contemporary Version_ © 1998, 2006, 2021, 2024 [Biblica,
 
 This resource is licensed under the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
 
+## Audio
+
+© 2025 Biblica, Inc. and Davar Partners International. Licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+
 ## Structure
 
 The repository is organized by language codes, with each language folder containing USFM and USX content files.
